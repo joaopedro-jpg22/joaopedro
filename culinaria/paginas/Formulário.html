@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="Stylesheet" type="text/css" href="../style.css">
+    <link rel="icon" type="image/png" href="../icones/food_bank_24dp_EA3323_FILL0_wght400_GRAD0_opsz24.png">
+</head>
+<body>
+    <h2 id="mak1"></h2>
+     <header>
+    <h1> Mundo da Culinária</h1>
+    
+  </header>
+
+  <main>
+    <section id="formulario">
+      <h2> Cadastro Gastronômico</h2>
+      <p>Preencha o formulário e faça parte da nossa comunidade culinária!</p>
+
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend> Dados Pessoais</legend>
+
+          <label for="nome">Nome completo:</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
+
+          <label for="email">E-mail:</label>
+          <input type="email" id="email" name="email" placeholder="Digite seu e-mail" required>
+
+          <label for="telefone">Telefone:</label>
+          <input type="tel" id="telefone" name="telefone" placeholder="(00) 00000-0000">
+
+          <label for="nascimento">Data de nascimento:</label>
+          <input type="date" id="nascimento" name="nascimento">
+        </fieldset>
+
+        <fieldset>
+          <legend>Preferências Culinárias</legend>
+
+          <label>Qual é o seu nível na cozinha?</label>
+          <div class="opcoes-radio">
+            <label><input type="radio" name="nivel" value="iniciante" required> Iniciante</label>
+            <label><input type="radio" name="nivel" value="intermediario"> Intermediário</label>
+            <label><input type="radio" name="nivel" value="avancado"> Avançado</label>
+            <label><input type="radio" name="nivel" value="chef"> Chef Profissional</label>
+          </div>
+
+          <label>Qual culinária você mais aprecia?</label>
+          <div class="opcoes-radio">
+            <label><input type="radio" name="culinaria" value="brasileira" required> Brasileira</label>
+            <label><input type="radio" name="culinaria" value="italiana"> Italiana</label>
+            <label><input type="radio" name="culinaria" value="japonesa"> Japonesa</label>
+            <label><input type="radio" name="culinaria" value="francesa"> Francesa</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend> Interesses</legend>
+
+          <label>Quais temas você tem interesse?</label>
+          <div class="opcoes-check">
+            <label><input type="checkbox" name="interesse" value="receitas"> Receitas novas</label>
+            <label><input type="checkbox" name="interesse" value="tecnicas"> Técnicas culinárias</label>
+            <label><input type="checkbox" name="interesse" value="vinhos"> Harmonização de vinhos</label>
+            <label><input type="checkbox" name="interesse" value="confeitaria"> Confeitaria</label>
+            <label><input type="checkbox" name="interesse" value="vegano"> Culinária vegana</label>
+            <label><input type="checkbox" name="interesse" value="internacional"> Gastronomia internacional</label>
+          </div>
+
+          <label for="mensagem">Comentário ou sugestão:</label>
+          <textarea id="mensagem" name="mensagem" rows="4" placeholder="Escreva aqui..."></textarea>
+        </fieldset>
+
+        <div class="botoes">
+          <input type="reset" value=" Limpar">
+          <input type="submit" value=" Enviar">
+        </div>
+
+      </form>
+    </section>
+  </main>
+  <a href="#mak1">Volte ao Ínicio</a>
+  
+</body>
+</html>
